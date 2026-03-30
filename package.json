@@ -4,6 +4,8 @@
   "description": "A responsive front-end social media application using Tailwind/Bootstrap with SASS.",
   "main": "index.js",
   "scripts": {
+    "dev": "tailwindcss -i ./src/input.css -o ./dist/style.css --watch",
+    "build": "tailwindcss -i ./src/input.css -o ./dist/style.css --minify",
     "test": "echo \"Error: no test specified\" && exit 1"
   },
   "repository": {
@@ -19,6 +21,8 @@
   },
   "homepage": "https://github.com/meluhrose/CSS_Frameworks#readme",
   "devDependencies": {
+    "@tailwindcss/cli": "^4.2.2",
+    "@tailwindcss/forms": "^0.5.11",
     "tailwindcss": "^4.2.1"
   }
 }
