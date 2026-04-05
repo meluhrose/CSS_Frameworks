@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Feed</title>
+<link href="../dist/style.css" rel="stylesheet">
+</head>
+
+<body class="bg-gray-100">
+
+<header class="bg-white shadow p-4 flex justify-between">
+<h1 class="text-xl font-bold">Social Feed</h1>
+<input
+type="text"
+placeholder="Search posts"
+class="border p-2 rounded focus:outline-none focus:ring-2 focus:ring-violet-500"
+/>
+</header>
+
+<main class="max-w-4xl mx-auto p-4">
+
+<!-- Create Post -->
+<div class="bg-white p-4 rounded shadow mb-6">
+<h2 class="font-bold mb-2">Create Post</h2>
+<textarea class="w-full border p-2 rounded mb-2 resize focus:outline-none focus:ring-2 focus:ring-violet-500" placeholder="What's on your mind?"></textarea>
+<button class="bg-violet-500 text-white px-4 py-2 rounded">
+Post
+</button>
+</div>
+
+<!-- Sort -->
+<select class="border p-2 rounded mb-2">
+<option>Newest</option>
+<option>Oldest</option>
+</select>
+
+<!-- Posts -->
+<div class="space-y-4">
+
+<div class="bg-white p-4 rounded shadow">
+<img src="#" class="rounded mb-2" alt="Post Image">
+<p class="font-semibold">Post Title</p>
+<p class="text-sm text-gray-500">by Username</p>
+</div>
+
+<div class="bg-white p-4 rounded shadow">
+<img src="#" class="rounded mb-2" alt="Post Image">
+<p class="font-semibold">Another Post</p>
+<p class="text-sm text-gray-500">by Username</p>
+</div>
+
+</div>
+
+</main>
+
+</body>
+</html>
