@@ -4,6 +4,11 @@
 
 A simple social media interface called Bubbles. The goal for this assignment was to create a responsive front-end application using a CSS framework installed via npm.
 
+<img width="250" height="250" alt="image" src="https://github.com/user-attachments/assets/44be9eb9-1d16-47fa-ae87-2996263ce6d0" />
+<br>
+<img width="250" height="250" alt="image" src="https://github.com/user-attachments/assets/4282fda8-358f-4ce6-827e-5085d9e23855" />
+
+
 
 ## 🛠 Built With
 
