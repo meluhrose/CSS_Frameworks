@@ -1,1 +1,8 @@
+@import url("https://fonts.googleapis.com/css2?family=Bagel+Fat+One&family=Roboto+Condensed:ital,wght@0,600;1,600&display=swap");
 @import "tailwindcss";
+
+@theme {
+  --font-bagel-fat-one: "Bagel Fat One", cursive;
+  --font-roboto-condensed: "Roboto Condensed", sans-serif;
+}
+
