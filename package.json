@@ -1,23 +1,28 @@
 {
-  "name": "css_frameworks",
+  "name": "bubbles_css_frameworks",
   "version": "1.0.0",
-  "description": "A responsive front-end social media application using Tailwind/Bootstrap with SASS.",
-  "main": "index.js",
+  "private": true,
+  "description": "A responsive, bubble-inspired social media interface built with HTML and Tailwind CSS.",
   "scripts": {
     "dev": "tailwindcss -i ./src/input.css -o ./dist/style.css --watch",
     "build": "tailwindcss -i ./src/input.css -o ./dist/style.css --minify",
     "format": "prettier --write \"**/*.{html,css,json,md}\"",
-    "check": "prettier --check \"**/*.{html,css,json,md}\" && npm run build",
-    "test": "echo \"Error: no test specified\" && exit 1"
+    "check": "prettier --check \"**/*.{html,css,json,md}\" && npm run build"
   },
   "repository": {
     "type": "git",
     "url": "git+https://github.com/meluhrose/CSS_Frameworks.git"
   },
-  "keywords": [],
-  "author": "",
+  "keywords": [
+    "tailwindcss",
+    "html",
+    "css",
+    "responsive-design",
+    "social-media",
+    "frontend"
+  ],
+  "author": "Mila Cacho",
   "license": "ISC",
-  "type": "commonjs",
   "bugs": {
     "url": "https://github.com/meluhrose/CSS_Frameworks/issues"
   },

@@ -1,58 +1,118 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
   <head>
     <meta charset="UTF-8" />
-    <title>Register</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <meta
+      name="description"
+      content="Join Bubbles to connect with friends, share your thoughts and discover new content."
+    />
+
+    <title>Register | Bubbles</title>
+
     <link href="../dist/style.css" rel="stylesheet" />
   </head>
+
   <body
-    class="bg-stone-300 flex flex-col content-center justify-center min-h-screen"
+    class="bubble-background bg-stone-300 font-roboto-condensed min-h-screen"
   >
-    <div class="justify-center mb-6 p-4 mx-auto">
-      <h1 class="font-bagel-fat-one text-2xl text-violet-800 text-center px-4 sm:px-10">Welcome to Bubbles!</h1>
-      <p class="font-roboto-condensed text-md text-center w-150 mb-4 px-4 sm:px-10">
-        Join our community to connect with friends, share your thoughts, and stay updated with the latest news. Please fill out the form below to create your account.
-      </p>
-    </div>
-    <div class="bg-white p-8 rounded-xl shadow-md w-1/2 max-w-sm mx-auto">
-      <h1 class="font-bagel-fat-one text-2xl text-violet-800 text-center mb-6">Register</h1>
-      <form action="../index.html" method="get" class="font-roboto-condensed mb-8 space-y-4">
-        <label for="username">Username</label>
-        <input
-          id="username"
-          type="text"
-          placeholder="username"
-          class="font-roboto-condensed w-full px-4 py-2 border rounded-xl focus:outline-none focus:ring-2 focus:ring-violet-500"
-          required
-        />
-        <label for="email">Email</label>
-        <input
-          id="email"
-          type="email"
-          placeholder="name@example.com"
-          class="font-roboto-condensed w-full px-4 py-2 border rounded-xl focus:outline-none focus:ring-2 focus:ring-violet-500"
-          required
-        />
-        <label for="password">Password</label>
-        <input
-          id="password"
-          type="password"
-          placeholder="Password"
-          class="font-roboto-condensed w-full px-4 py-2 border rounded-xl focus:outline-none focus:ring-2 focus:ring-violet-500"
-          required
-          minlength="8"
-        />
-        <button
-          type="submit"
-          class="font-roboto-condensed w-1/2 mx-auto bg-violet-500 text-white font-bold py-2 rounded-xl flex justify-center hover:bg-violet-600 transition duration-200"
+    <main
+      class="min-h-screen flex flex-col items-center justify-center px-4 py-10"
+    >
+      <div class="max-w-lg text-center mb-6">
+        <h1
+          class="font-bagel-fat-one text-2xl sm:text-3xl text-violet-800 mb-4"
+        >
+          Welcome to Bubbles!
+        </h1>
+
+        <p class="text-base text-stone-700">
+          Join our community to connect with friends, share your thoughts, and
+          stay updated with the latest news. Please fill out the form below to
+          create your account.
+        </p>
+      </div>
+
+      <!-- Registration card -->
+      <section
+        class="bg-white p-6 sm:p-8 rounded-xl shadow-md w-full max-w-sm"
+        aria-labelledby="register-title"
+      >
+        <h2
+          id="register-title"
+          class="font-bagel-fat-one text-2xl text-violet-800 text-center mb-6"
         >
           Register
-        </button>
-        <p class="font-roboto-condensed text-center mt-4">
-          Already have an account?
-          <a href="../index.html" class="text-violet-500 hover:underline">Login</a>
-        </p>
-      </form>
-    </div>
+        </h2>
+        <!-- Registration form inputs -->
+        <form action="../index.html" method="get" class="space-y-4">
+          <div class="space-y-1">
+            <label for="username" class="block font-medium"> Username </label>
+
+            <input
+              id="username"
+              type="text"
+              placeholder="Username"
+              autocomplete="username"
+              class="w-full px-4 py-2 border border-stone-400 rounded-xl focus:outline-none focus:ring-2 focus:ring-violet-500"
+              required
+            />
+          </div>
+
+          <div class="space-y-1">
+            <label for="email" class="block font-medium"> Email </label>
+
+            <input
+              id="email"
+              type="email"
+              placeholder="name@example.com"
+              autocomplete="email"
+              class="w-full px-4 py-2 border border-stone-400 rounded-xl focus:outline-none focus:ring-2 focus:ring-violet-500"
+              required
+            />
+          </div>
+
+          <!-- Password -->
+          <div class="space-y-1">
+            <label for="password" class="block font-medium"> Password </label>
+
+            <input
+              id="password"
+              type="password"
+              placeholder="Password"
+              autocomplete="new-password"
+              aria-describedby="password-hint"
+              class="w-full px-4 py-2 border border-stone-400 rounded-xl focus:outline-none focus:ring-2 focus:ring-violet-500"
+              required
+              minlength="8"
+            />
+
+            <p id="password-hint" class="text-sm text-stone-600">
+              Must contain at least 8 characters.
+            </p>
+          </div>
+
+          <!-- Submit button -->
+          <button
+            type="submit"
+            class="w-full bg-violet-700 text-white font-bold py-3 rounded-xl hover:bg-violet-800 focus-visible:ring-2 focus-visible:ring-violet-600 focus-visible:ring-offset-2 transition-colors duration-200"
+          >
+            Register
+          </button>
+
+          <!-- Login link -->
+          <p class="text-center text-sm">
+            Already have an account?
+            <a
+              href="../index.html"
+              class="text-violet-700 font-semibold hover:underline"
+            >
+              Login
+            </a>
+          </p>
+        </form>
+      </section>
+    </main>
   </body>
 </html>

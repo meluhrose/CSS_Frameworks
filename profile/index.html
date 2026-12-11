@@ -1,60 +1,107 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
   <head>
     <meta charset="UTF-8" />
-    <title>Profile</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <meta
+      name="description"
+      content="Explore user profiles, followers and shared posts on Bubbles."
+    />
+
+    <title>Profile | Bubbles</title>
+
     <link href="../dist/style.css" rel="stylesheet" />
   </head>
 
-  <body class="bg-stone-300">
+  <body class="bubble-background min-h-screen">
+    <!-- Navigation -->
     <header>
-      <nav class="bg-white p-4 shadow mb-6">
-        <div class="max-w-4xl mx-auto flex justify-between items-center">
-          <a href="../index.html" class="font-bagel-fat-one text-xl text-violet-800">Bubbles</a>
-          <div>
-            <a
-              href="../feed/index.html"
-              class="font-roboto-condensed text-gray-800 hover:text-gray-800 mx-2"
-              >Feed</a
-            >
-            <a
-              href="../profile/index.html"
-              class="font-roboto-condensed text-gray-800 hover:text-gray-800 mx-2">My Profile</a
-            >
-          </div>
+      <nav class="navbar" aria-label="Main navigation">
+        <div
+          class="max-w-4xl mx-auto flex flex-wrap justify-between items-center gap-4"
+        >
+          <a href="../index.html" class="nav-brand"> Bubbles </a>
+
+          <ul class="flex items-center gap-4">
+            <li>
+              <a href="../feed/index.html" class="nav-link"> Feed </a>
+            </li>
+
+            <li>
+              <a
+                href="../profile/index.html"
+                class="nav-link"
+                aria-current="page"
+              >
+                My Profile
+              </a>
+            </li>
+          </ul>
         </div>
       </nav>
     </header>
 
-    <main class="font-roboto-condensed max-w-4xl mx-auto p-6">
-      <!-- Profile Info -->
-      <div class="w-1/2 mx-auto bg-white p-6 rounded-xl shadow text-center">
-        <img src="../assets/profile.png" class="w-24 h-24 rounded-full mx-auto mb-4" />
-        <h1 class="text-xl font-bold">Username</h1>
-        <button
-          class="mx-auto text-white font-bold bg-violet-500 hover:bg-violet-600 transition duration-200 px-4 py-2 rounded-xl"
-        >
-          Follow
-        </button>
+    <main class="max-w-4xl mx-auto px-4 py-8 sm:px-6">
+      <!-- Profile information -->
+      <section
+        class="content-card w-full max-w-md mx-auto text-center"
+        aria-labelledby="profile-title"
+      >
+        <img
+          src="../assets/profile.png"
+          alt="User profile picture"
+          class="profile-avatar mb-4"
+          width="96"
+          height="96"
+        />
 
-        <div class="flex flex-col justify-center gap-2 mt-4 text-sm">
-          <p><strong>1</strong> Followers</p>
-          <p><strong>2</strong> Following</p>
-        </div>
-      </div>
-      <!-- User's Posts -->
-      <h2 class="text-xl font-bold mt-6 mb-4 text-center">Posts</h2>
-      <div class="flex flex-col gap-4 mb-6 justify-center">
-        <div class="bg-white p-4 rounded-xl shadow">
-          <img src="../assets/12-toy-car.jpg" class="h-48 w-95 object-cover rounded-xl mb-2" alt="Post Image" />
-          <p>Check out my new toy car!</p>
-        </div>
+        <h1 id="profile-title" class="text-2xl mb-4">Username</h1>
 
-        <div class="bg-white p-4 rounded-xl shadow">
-          <img src="../assets/museum.jpg" class="h-48 w-95 object-cover rounded-xl mb-2" alt="Post Image" />
-          <p>Visited the museum today!</p>
+        <button type="button" class="primary-btn">Follow</button>
+
+        <div class="flex justify-center gap-6 mt-6 text-sm">
+          <div>
+            <p class="text-lg font-bold">1</p>
+            <p class="text-stone-600">Follower</p>
+          </div>
+
+          <div>
+            <p class="text-lg font-bold">2</p>
+            <p class="text-stone-600">Following</p>
+          </div>
         </div>
-      </div>
+      </section>
+
+      <!-- User posts -->
+      <section class="mt-8" aria-labelledby="posts-title">
+        <h2 id="posts-title" class="text-2xl text-center mb-6">Posts</h2>
+
+        <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+          <article class="content-card">
+            <img
+              src="../assets/12-toy-car.jpg"
+              alt="Toy car"
+              class="post-image mb-4"
+              loading="lazy"
+            />
+
+            <p>Check out my new toy car!</p>
+          </article>
+
+          <article class="content-card">
+            <img
+              src="../assets/museum.jpg"
+              alt="Museum visit"
+              class="post-image mb-4"
+              loading="lazy"
+            />
+
+            <p>Visited the museum today!</p>
+          </article>
+        </div>
+      </section>
     </main>
+    <script src="../dist/script.js"></script>
   </body>
 </html>

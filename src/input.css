@@ -1,8 +1,166 @@
-@import url("https://fonts.googleapis.com/css2?family=Bagel+Fat+One&family=Roboto+Condensed:ital,wght@0,600;1,600&display=swap");
+@import url("https://fonts.googleapis.com/css2?family=Bagel+Fat+One&family=Roboto+Condensed:wght@400;500;600;700&display=swap");
 @import "tailwindcss";
 
+/* Typography */
 @theme {
   --font-bagel-fat-one: "Bagel Fat One", cursive;
   --font-roboto-condensed: "Roboto Condensed", sans-serif;
 }
 
+/* Colour palette */
+@theme inline {
+  --color-primary: var(--color-violet-700);
+  --color-primary-hover: var(--color-violet-800);
+  --color-heading: var(--color-violet-800);
+  --color-background: var(--color-violet-50);
+  --color-surface: var(--color-white);
+  --color-bubble: var(--color-violet-100);
+  --color-bubble-border: var(--color-violet-200);
+  --color-bubble-pink: var(--color-pink-100);
+  --color-text: var(--color-violet-950);
+}
+
+/* Global styling */
+@layer base {
+  body {
+    @apply font-roboto-condensed text-text min-h-screen
+      bg-linear-to-br from-background via-white to-bubble-pink;
+  }
+
+  h1,
+  h2,
+  h3,
+  h4,
+  h5,
+  h6 {
+    @apply font-bagel-fat-one text-heading;
+  }
+
+  a:focus-visible {
+    @apply outline-2 outline-offset-4 outline-primary;
+  }
+}
+
+/* Reusable components */
+@layer components {
+  /* Authentication card */
+  .auth-card {
+    @apply w-full max-w-sm bg-surface p-6 sm:p-8
+      rounded-4xl border border-bubble-border
+      shadow-lg shadow-violet-200/40;
+  }
+
+  /* Content cards */
+  .content-card {
+    @apply bg-surface p-4 sm:p-6
+      rounded-4xl border border-bubble-border
+      shadow-md shadow-violet-200/40;
+  }
+
+  /* Form labels */
+  .form-label {
+    @apply block font-medium;
+  }
+
+  /* Form inputs */
+  .form-input {
+    @apply w-full px-4 py-3
+      border border-violet-500
+      bg-background rounded-3xl
+      focus:outline-none focus:ring-2
+      focus:ring-primary;
+  }
+
+  /* File upload input */
+  .file-input {
+    @apply w-full border border-violet-500
+      rounded-3xl p-2 bg-background text-sm
+      file:mr-3 file:rounded-full file:border-0
+      file:bg-primary file:text-white
+      file:px-3 file:py-2
+      hover:file:bg-primary-hover
+      focus-visible:ring-2 focus-visible:ring-primary;
+  }
+
+  /* Primary button */
+  .primary-btn {
+    @apply bg-primary text-white font-bold
+      py-3 px-6 rounded-full
+      hover:bg-primary-hover
+      focus-visible:ring-2
+      focus-visible:ring-primary
+      focus-visible:ring-offset-2
+      shadow-md shadow-violet-200
+      transition-colors duration-200;
+  }
+
+  /* Navigation */
+  .navbar {
+    @apply bg-white/90 backdrop-blur-md
+      rounded-4xl px-4 sm:px-6 py-4 mx-4 mt-4
+      shadow-md shadow-violet-200/40;
+  }
+
+  .nav-brand {
+    @apply font-bagel-fat-one text-2xl text-heading;
+  }
+
+  .nav-link {
+    @apply inline-block text-text px-3 py-2 rounded-full
+      hover:bg-bubble hover:text-primary
+      transition-colors duration-200;
+  }
+
+  .nav-link[aria-current="page"] {
+    @apply bg-bubble text-primary font-bold
+      underline underline-offset-4;
+  }
+
+  /* Profile avatar */
+  .profile-avatar {
+    @apply w-24 h-24 rounded-full object-cover
+      mx-auto ring-4 ring-bubble-border;
+  }
+
+  /* Small user avatar */
+  .user-avatar {
+    @apply w-8 h-8 rounded-full object-cover
+      ring-2 ring-bubble-border;
+  }
+
+  /* Post images */
+  .post-image {
+    @apply w-full aspect-video object-cover rounded-3xl;
+  }
+
+  /* Decorative bubble background */
+  .bubble-background {
+    @apply relative isolate;
+  }
+
+  .bubble-background::before,
+  .bubble-background::after {
+    content: "";
+
+    @apply fixed -z-10 rounded-full
+      pointer-events-none border-2 border-white/80;
+
+    background: radial-gradient(
+      circle at 79% 13%,
+      rgba(255, 255, 255, 0.9),
+      rgba(221, 214, 254, 0.3) 45%,
+      rgba(196, 181, 253, 0.6) 100%
+    );
+    box-shadow:
+      inset 0 0 25px rgba(255, 255, 255, 0.6),
+      0 8px 30px rgba(139, 92, 246, 0.1);
+  }
+
+  .bubble-background::before {
+    @apply size-48 sm:size-80 -top-16 -left-16;
+  }
+
+  .bubble-background::after {
+    @apply size-56 sm:size-96 -bottom-20 -right-20;
+  }
+}
