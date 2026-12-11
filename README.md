@@ -1,12 +1,18 @@
 # CSS Frameworks Course Assignment
 
-## ⭐ Description
+## Description
 
-A simple social media interface called Bubbles. The goal for this assignment was to create a responsive front-end application using a CSS framework installed via npm.
+Bubbles is a responsive social media interface designed to provide a friendly and playful space for users to connect, share their thoughts and discover posts.
 
-<img width="250" height="250" alt="image" src="https://github.com/user-attachments/assets/44be9eb9-1d16-47fa-ae87-2996263ce6d0" />
-<br>
-<img width="250" height="250" alt="image" src="https://github.com/user-attachments/assets/4282fda8-358f-4ce6-827e-5085d9e23855" />
+The goal of this assignment was to create a responsive front-end application using a CSS framework installed via npm. Tailwind CSS was used to create consistent styling, responsive layouts and reusable components.
+
+The project was later improved as part of Portfolio 2, focusing on visual identity, responsiveness, accessibility and maintainable styling.
+
+**Live website:** [Bubbles Social](https://meluhrose.github.io/CSS_Frameworks/)
+
+<img width="625" height="625" alt="bubble homepage" src="https://github.com/user-attachments/assets/8cae7c38-f534-4933-b2b9-e8c68304dd9d" />
+<img width="625" height="625" alt="feed layout" src="https://github.com/user-attachments/assets/1e079f14-c1b8-4198-a3cc-92c615920404" />
+
 
 ## 🛠 Built With
 
@@ -64,8 +70,6 @@ cd CSS_Frameworkds
 
 ## Contact
 
-🤍 Created by **Milagros Vasshus**
+🤍 Created by **Mila Cacho**
 
 💌 Email: meluhrose@gmail.com
-
-🔗 Project Link: <a href="https://meluhrose.github.io/CSS_Frameworks/">Bubbles Social</a>
