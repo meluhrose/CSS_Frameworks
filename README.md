@@ -46,8 +46,8 @@ cd CSS_Frameworkds
 ```
 ### 2. Install dependencies
 ```bash
-   npm install
-   ```
+npm install
+```
 ### 3. Start Tailwind CSS in watch mode
 
 ```bash
